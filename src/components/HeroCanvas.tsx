@@ -4,7 +4,7 @@ import { useRef, useEffect, useState } from "react";
 import { useScroll, useTransform, useMotionValueEvent } from "framer-motion";
 
 const FRAME_COUNT = 112;
-const IMAGE_PATH = "/images/phoenix/sequence";
+const IMAGE_PATH = "/images/kurungi/sequence";
 
 export default function HeroCanvas() {
     const canvasRef = useRef<HTMLCanvasElement>(null);

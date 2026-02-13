@@ -5,12 +5,12 @@ import { CheckCircle2 } from "lucide-react";
 
 export default function Advantage() {
     return (
-        <section className="py-24 bg-phoenix-dark relative border-t border-white/5">
+        <section className="py-24 bg-kurungi-dark relative border-t border-white/5">
             <div className="container mx-auto px-6">
                 <div className="bg-gradient-to-r from-white/5 to-transparent rounded-3xl p-8 md:p-16 border border-white/10 relative overflow-hidden">
 
                     {/* Abstract background element */}
-                    <div className="absolute -right-20 -top-20 w-96 h-96 bg-phoenix-orange/20 rounded-full blur-[100px]" />
+                    <div className="absolute -right-20 -top-20 w-96 h-96 bg-kurungi-accent/20 rounded-full blur-[100px]" />
 
                     <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
                         <div className="md:w-1/2">
@@ -21,7 +21,7 @@ export default function Advantage() {
                                 className="text-3xl md:text-5xl font-bold text-white mb-6"
                             >
                                 Smart Admissions. <br />
-                                <span className="text-phoenix-orange">Lower Capitation.</span>
+                                <span className="text-kurungi-accent">Lower Capitation.</span>
                             </motion.h2>
                             <motion.p
                                 initial={{ opacity: 0, x: -20 }}
@@ -35,7 +35,7 @@ export default function Advantage() {
                             <motion.button
                                 whileHover={{ scale: 1.05 }}
                                 whileTap={{ scale: 0.95 }}
-                                className="bg-white text-phoenix-dark px-8 py-3 rounded-full font-bold hover:bg-gray-200 transition-colors"
+                                className="bg-white text-kurungi-dark px-8 py-3 rounded-full font-bold hover:bg-gray-200 transition-colors"
                             >
                                 Check Fee Structure
                             </motion.button>
@@ -57,7 +57,7 @@ export default function Advantage() {
                                     transition={{ delay: idx * 0.1 }}
                                     className="flex items-center gap-4 bg-black/40 p-4 rounded-xl border border-white/5"
                                 >
-                                    <CheckCircle2 className="text-phoenix-gold shrink-0" />
+                                    <CheckCircle2 className="text-kurungi-accent shrink-0" />
                                     <span className="text-white font-medium">{item}</span>
                                 </motion.div>
                             ))}

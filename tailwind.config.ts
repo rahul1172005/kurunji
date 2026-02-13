@@ -12,7 +12,7 @@ const config: Config = {
                 sans: ["var(--font-outfit)", "sans-serif"],
             },
             colors: {
-                phoenix: {
+                kurungi: {
                     primary: "#FF6A00", // Start of gradient
                     primaryDark: "#FF3D00", // End of gradient
                     accent: "#FFB703", // Gold
@@ -23,8 +23,8 @@ const config: Config = {
                 },
             },
             backgroundImage: {
-                "phoenix-gradient": "linear-gradient(135deg, #FF6A00 0%, #FF3D00 100%)",
-                "phoenix-gradient-hover": "linear-gradient(135deg, #FF8533 0%, #FF521F 100%)",
+                "kurungi-gradient": "linear-gradient(135deg, #FF6A00 0%, #FF3D00 100%)",
+                "kurungi-gradient-hover": "linear-gradient(135deg, #FF8533 0%, #FF521F 100%)",
             },
             boxShadow: {
                 'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',

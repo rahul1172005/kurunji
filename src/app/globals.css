@@ -3,13 +3,13 @@
 @theme {
   --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 
-  --color-phoenix-bg: #FFFFFF;
-  --color-phoenix-text: #111111;
-  --color-phoenix-gray: #F5F5F7;
+  --color-kurungi-bg: #FFFFFF;
+  --color-kurungi-text: #111111;
+  --color-kurungi-gray: #F5F5F7;
   /* Apple Gray */
 
-  --color-background: var(--color-phoenix-bg);
-  --color-foreground: var(--color-phoenix-text);
+  --color-background: var(--color-kurungi-bg);
+  --color-foreground: var(--color-kurungi-text);
 }
 
 :root {

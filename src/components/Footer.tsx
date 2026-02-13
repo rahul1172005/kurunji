@@ -13,9 +13,10 @@ export default function Footer() {
                     <div className="lg:col-span-5">
                         <Link href="/" className="inline-block mb-6">
                             <img
-                                src="/logo.png"
-                                alt="Phoenix logo"
-                                className="h-24 md:h-32 w-auto object-contain"
+                                src="/images/logok.png?v=2"
+                                alt="Kurungi logo"
+                                className="h-28 md:h-40 w-auto object-contain"
+                                style={{ transform: "scale(1.5) translate(0px, 0px)" }}
                             />
                         </Link>
                         <p className="text-gray-500 text-lg leading-relaxed mb-8 max-w-sm">
@@ -71,7 +72,7 @@ export default function Footer() {
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <Mail className="shrink-0 text-black" size={18} />
-                                    <span>admissions@phoenix.edu</span>
+                                    <span>admissions@kurungi.edu</span>
                                 </li>
                             </ul>
                         </div>
@@ -82,7 +83,7 @@ export default function Footer() {
 
                 {/* Bottom Section */}
                 <div className="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
-                    <p>© 2026 Phoenix Education Consultancy. All Rights Reserved.</p>
+                    <p>© 2026 Kurungi Education Consultancy. All Rights Reserved.</p>
 
                     <div className="flex gap-4 mt-4 md:mt-0 mb-4 md:mb-0">
                         {[Facebook, Twitter, Instagram, Linkedin].map((Icon, i) => (

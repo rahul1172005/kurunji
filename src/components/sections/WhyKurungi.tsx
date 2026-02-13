@@ -25,13 +25,13 @@ const FeatureBlock = ({ icon, title, desc }: { icon: any, title: string, desc: s
     </div>
 );
 
-export default function WhyPhoenix() {
+export default function WhyKurungi() {
     return (
         <section id="mentorship" className="py-24 px-4 md:px-6 max-w-[1400px] mx-auto">
 
             <div className="mb-20">
                 <h2 className="text-5xl md:text-7xl font-semibold tracking-tight text-[#1D1D1F] mb-6">
-                    Why Phoenix?
+                    Why Kurungi?
                 </h2>
                 <p className="text-2xl text-gray-500 max-w-2xl font-medium">
                     We don't just process admissions. We architect careers with precision, integrity, and deep industry intelligence.

@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import HeroSection from "@/components/sections/HeroSection";
 import CollegesMarquee from "@/components/sections/CollegesMarquee"; // NEW: Infinite Scroll
 import WhatWeDo from "@/components/sections/WhatWeDo"; // Services (Bento)
-import WhyPhoenix from "@/components/sections/WhyPhoenix"; // NEW: Expanded Content
+import WhyKurungi from "@/components/sections/WhyKurungi"; // NEW: Expanded Content
 import FeaturedStats from "@/components/sections/Process"; // Stats (Dark Panel)
 import NewsContact from "@/components/sections/NewsContact"; // Bottom Grid
 
@@ -14,7 +14,7 @@ export default function Home() {
       <HeroSection />
       <CollegesMarquee />
       <WhatWeDo />
-      <WhyPhoenix />
+      <WhyKurungi />
       <FeaturedStats />
       <NewsContact />
       <Footer />
